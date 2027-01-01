@@ -8,7 +8,6 @@ Local-first builder. My hardware, my builds, no hosted anything. I ship systems 
 - **Crechecore** — browser game; playable builds at [crashproof.press/projects](https://crashproof.press/projects/).
 - **Mesh Sim** — high-fidelity mesh network simulator: PHY, MAC, L3/L4, Bluetooth, LoRa, dynamic topology editing.
 - **Mesh Registry** — browser-only distributed registry over a WebSocket mesh, CRDT state sync.
-- **NewsCruise** — tunable news and trading feed.
 - **Local Events Map** — local-first events map, Rust/WASM clustering.
 - **Sortit Affair** — Roku channel; listing at [crashproof.press/projects/roku](https://crashproof.press/projects/roku/).
 
