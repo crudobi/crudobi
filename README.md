@@ -7,8 +7,6 @@ Local-first builder. My hardware, my builds, no hosted anything. I ship systems 
 - **CrashLab** — SSH wargame for production engineering: 25 levels (L0–L24) of broken systems you fix the crash-only way under a kill-chaos judge, from atomic writes to load shedding and canary deploys. Playable at [crashproof.press](https://crashproof.press/).
 - **Crechecore** — browser game; playable builds at [crashproof.press/projects](https://crashproof.press/projects/).
 - **Mesh Sim** — high-fidelity mesh network simulator: PHY, MAC, L3/L4, Bluetooth, LoRa, dynamic topology editing.
-- **Mesh Registry** — browser-only distributed registry over a WebSocket mesh, CRDT state sync.
-- **Local Events Map** — local-first events map, Rust/WASM clustering.
 - **Sortit Affair** — Roku channel; listing at [crashproof.press/projects/roku](https://crashproof.press/projects/roku/).
 
 Live projects: [crashproof.press/projects](https://crashproof.press/projects/)
